@@ -38,7 +38,7 @@ El hash tiene que ser:
 
 Seguí los 11 pasos de la guía: [guia-servidor.pdf](guia-servidor.pdf). Leé `preparar.sh` antes de ejecutarlo con `sudo`: solo funciona en Google Cloud Shell, cambia tu máquina de práctica, no se conecta con ninguna IP del caso, no envía nada a internet ni reinicia SSH, y las contraseñas de los usuarios de ejemplo se generan al azar, sin mostrarse. Al final, `sudo bash verificar.sh` comprueba los siete controles y te da un código de verificación único para tu usuario de Cloud Shell: entregá el código y el usuario.
 
-Video con los 11 pasos resueltos: [Contención y hardening de un servidor comprometido, resuelto](https://youtu.be/eAXZuOkoG2s). Después de intentarlo, compará con [respuestas-servidor.pdf](respuestas-servidor.pdf).
+Video con los 11 pasos resueltos: [Contención y hardening de un servidor comprometido, resuelto](https://youtu.be/7bXlsczDc6w). Después de intentarlo, compará con [respuestas-servidor.pdf](respuestas-servidor.pdf).
 
 ## Contenido
 
