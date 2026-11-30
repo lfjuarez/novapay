@@ -36,7 +36,7 @@ El hash tiene que ser:
 045ef959a188452f95d648d32928ac48e66d7a865da83a2f1ed483fad2b9e6cb  caso-servidor.zip
 ```
 
-Seguí los 11 pasos de la guía: [guia-servidor.pdf](guia-servidor.pdf). Leé `preparar.sh` antes de ejecutarlo con `sudo`: solo funciona en Google Cloud Shell, cambia tu máquina de práctica, no se conecta con ninguna IP del caso, no envía nada a internet ni reinicia SSH, y las contraseñas de los usuarios de ejemplo se generan al azar, sin mostrarse. Al final, `sudo bash verificar.sh` comprueba los siete controles y te da un código de verificación único para tu usuario de Cloud Shell: entregá el código y el usuario.
+Seguí los 11 pasos de la guía: [guia-servidor.pdf](guia-servidor.pdf). Leé `preparar.sh` antes de ejecutarlo con `sudo`: solo funciona en Google Cloud Shell, cambia tu máquina de práctica, no se conecta con ninguna IP del caso, no envía nada a internet ni reinicia SSH, y las contraseñas de los usuarios de ejemplo se generan al azar, sin mostrarse. Al final, `sudo bash verificar.sh` comprueba los siete controles y te da un código de verificación único para tu usuario de Cloud Shell: subí el código y el usuario en la actividad «Tarea · Clase 6» de la plataforma del curso.
 
 Video con los 11 pasos resueltos: [Contención y hardening de un servidor comprometido, resuelto](https://youtu.be/7bXlsczDc6w). Después de intentarlo, compará con [respuestas-servidor.pdf](respuestas-servidor.pdf).
 
@@ -56,7 +56,7 @@ El hash tiene que ser:
 33ff0e20c076ba62f502a90e86345c5f4bccaa8b431ef43ab9f8e50960478dee  caso-usuarios.zip
 ```
 
-El paquete está firmado con la llave del curso. La huella de esa llave se publica por otro canal (la plataforma y el grupo del curso) y tiene que coincidir con la que muestra el paso 11. Seguí los 11 pasos de la guía: [guia-usuarios.pdf](guia-usuarios.pdf). El lab no se entrega: es práctica para el examen del Módulo 4.
+El paquete está firmado con la llave del curso. La huella de esa llave se publica por otro canal (la plataforma y el grupo del curso) y tiene que coincidir con la que muestra el paso 11. Seguí los 11 pasos de la guía: [guia-usuarios.pdf](guia-usuarios.pdf). El código del verificador, con tu usuario de Cloud Shell, se sube en la actividad «Tarea · Clase 7» de la plataforma del curso.
 
 ## Contenido
 
