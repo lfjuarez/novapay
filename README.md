@@ -40,6 +40,24 @@ Seguí los 11 pasos de la guía: [guia-servidor.pdf](guia-servidor.pdf). Leé `p
 
 Video con los 11 pasos resueltos: [Contención y hardening de un servidor comprometido, resuelto](https://youtu.be/7bXlsczDc6w). Después de intentarlo, compará con [respuestas-servidor.pdf](respuestas-servidor.pdf).
 
+## Parte 3 · La tabla de usuarios: medir qué se expuso y protegerla (Clase 7)
+
+Con la contraseña de la base que quedó a la vista, el atacante pudo copiar la tabla de usuarios de Novapay. Medí qué contraseñas se adivinan con una lista de contraseñas comunes, decidí qué cuentas quedan comprometidas y cuáles expuestas, cifrá la copia y firmá el informe, en tu propio Cloud Shell:
+
+```
+wget https://lfjuarez.github.io/novapay/caso-usuarios.zip
+wget https://lfjuarez.github.io/novapay/caso-usuarios.zip.sig
+sha256sum caso-usuarios.zip
+```
+
+El hash tiene que ser:
+
+```
+33ff0e20c076ba62f502a90e86345c5f4bccaa8b431ef43ab9f8e50960478dee  caso-usuarios.zip
+```
+
+El paquete está firmado con la llave del curso. La huella de esa llave se publica por otro canal (la plataforma y el grupo del curso) y tiene que coincidir con la que muestra el paso 11. Seguí los 11 pasos de la guía: [guia-usuarios.pdf](guia-usuarios.pdf). El lab no se entrega: es práctica para el examen del Módulo 4.
+
 ## Contenido
 
 | Archivo | Qué es |
@@ -53,5 +71,9 @@ Video con los 11 pasos resueltos: [Contención y hardening de un servidor compro
 | `caso-servidor.zip.sha256` | El hash publicado de la Parte 2 |
 | `guia-servidor.pdf` | La guía de la Parte 2 |
 | `respuestas-servidor.pdf` | Lo que tenía que aparecer en cada paso y las respuestas sugeridas de la Parte 2 |
+| `caso-usuarios.zip` | Parte 3: `usuarios.csv`, `comunes.txt`, `adivinar.sh`, `verificar.sh` y las notas del caso |
+| `caso-usuarios.zip.sha256` | El hash publicado de la Parte 3 |
+| `caso-usuarios.zip.sig` | La firma del paquete de la Parte 3, hecha con la llave del curso |
+| `guia-usuarios.pdf` | La guía de la Parte 3 |
 
 Usalo solo para aprender: escaneá y probá únicamente en tus equipos o con permiso escrito.
