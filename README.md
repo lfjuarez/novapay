@@ -58,7 +58,7 @@ El hash tiene que ser:
 
 El paquete está firmado con la llave del curso. La huella de esa llave se publica por otro canal (la plataforma del curso, junto a la guía del laboratorio) y tiene que coincidir con la que muestra el paso 11. Seguí los 11 pasos de la guía: [guia-usuarios.pdf](guia-usuarios.pdf). El código del verificador, con tu usuario de Cloud Shell, se sube en la actividad «Tarea · Clase 7» de la plataforma del curso.
 
-Video con los 11 pasos resueltos: [La tabla de usuarios · Caso Novapay resuelto](https://youtu.be/lXLFMWjy--g). Después de intentarlo, compará con [respuestas-usuarios.pdf](respuestas-usuarios.pdf).
+Video con los 11 pasos resueltos: [La tabla de usuarios, resuelto](https://youtu.be/lXLFMWjy--g). Después de intentarlo, compará con [respuestas-usuarios.pdf](respuestas-usuarios.pdf).
 
 ## Contenido
 
@@ -77,10 +77,12 @@ Video con los 11 pasos resueltos: [La tabla de usuarios · Caso Novapay resuelto
 | `caso-usuarios.zip.sha256` | El hash publicado de la Parte 3 |
 | `caso-usuarios.zip.sig` | La firma del paquete de la Parte 3, hecha con la llave del curso |
 | `guia-usuarios.pdf` | La guía de la Parte 3 |
+| `respuestas-usuarios.pdf` | Lo que tenía que aparecer en cada paso y las respuestas sugeridas de la Parte 3 |
+| `clase7-slides.pdf`, `clase7-resumen.pdf`, `clase7-apunte.pdf` | Las slides, el resumen teórico y el apunte de estudio de la Clase 7 |
+| `clase7-hoja-de-comandos.pdf` | Los comandos del lab de la Clase 7, cada uno con qué hace |
+| `clase7-guia-practica.pdf` | La guía práctica opcional de la Clase 7 |
 
 Usalo solo para aprender: escaneá y probá únicamente en tus equipos o con permiso escrito.
-
-Después de intentarlo, compará con [respuestas-usuarios.pdf](respuestas-usuarios.pdf). Material de la clase: [clase7-slides.pdf](clase7-slides.pdf) y [clase7-apunte.pdf](clase7-apunte.pdf).
 
 ### Reto de la Clase 7
 
