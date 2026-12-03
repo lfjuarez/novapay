@@ -56,7 +56,9 @@ El hash tiene que ser:
 33ff0e20c076ba62f502a90e86345c5f4bccaa8b431ef43ab9f8e50960478dee  caso-usuarios.zip
 ```
 
-El paquete está firmado con la llave del curso. La huella de esa llave se publica por otro canal (la plataforma y el grupo del curso) y tiene que coincidir con la que muestra el paso 11. Seguí los 11 pasos de la guía: [guia-usuarios.pdf](guia-usuarios.pdf). El código del verificador, con tu usuario de Cloud Shell, se sube en la actividad «Tarea · Clase 7» de la plataforma del curso.
+El paquete está firmado con la llave del curso. La huella de esa llave se publica por otro canal (la plataforma del curso, junto a la guía del laboratorio) y tiene que coincidir con la que muestra el paso 11. Seguí los 11 pasos de la guía: [guia-usuarios.pdf](guia-usuarios.pdf). El código del verificador, con tu usuario de Cloud Shell, se sube en la actividad «Tarea · Clase 7» de la plataforma del curso.
+
+Video con los 11 pasos resueltos: [La tabla de usuarios · Caso Novapay resuelto](https://youtu.be/lXLFMWjy--g). Después de intentarlo, compará con [respuestas-usuarios.pdf](respuestas-usuarios.pdf).
 
 ## Contenido
 
