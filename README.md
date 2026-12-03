@@ -77,3 +77,13 @@ El paquete está firmado con la llave del curso. La huella de esa llave se publi
 | `guia-usuarios.pdf` | La guía de la Parte 3 |
 
 Usalo solo para aprender: escaneá y probá únicamente en tus equipos o con permiso escrito.
+
+Después de intentarlo, compará con [respuestas-usuarios.pdf](respuestas-usuarios.pdf). Material de la clase: [clase7-slides.pdf](clase7-slides.pdf) y [clase7-apunte.pdf](clase7-apunte.pdf).
+
+### Reto de la Clase 7
+
+En [reto-clase7/](reto-clase7/) hay dos mensajes, `mensaje-a.txt` y `mensaje-b.txt`, cada uno con su firma (`.sig`). Las dos firmas son válidas, pero solo una se hizo con la llave del curso. ¿Cuál es el mensaje verdadero? Usá el comando del paso 11 de la guía:
+
+```
+ssh-keygen -Y check-novalidate -n file -s mensaje-a.txt.sig < mensaje-a.txt
+```

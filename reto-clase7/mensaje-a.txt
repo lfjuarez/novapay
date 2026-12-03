@@ -1,0 +1,4 @@
+Aviso del equipo de seguridad de Novapay
+
+Desde el 16/12 las contraseñas de la tabla de usuarios se guardan con bcrypt.
+Todas las cuentas expuestas tienen que cambiar su contraseña antes del 18/12.
