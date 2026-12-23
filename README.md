@@ -81,6 +81,8 @@ Video con los 11 pasos resueltos: [La tabla de usuarios, resuelto](https://youtu
 | `clase7-slides.pdf`, `clase7-resumen.pdf`, `clase7-apunte.pdf` | Las slides, el resumen teórico y el apunte de estudio de la Clase 7 |
 | `clase7-hoja-de-comandos.pdf` | Los comandos del lab de la Clase 7, cada uno con qué hace |
 | `clase7-guia-practica.pdf` | La guía práctica opcional de la Clase 7 |
+| `clase8-slides.pdf`, `clase8-resumen.pdf` | Los slides, con los temas opcionales incluidos, y el resumen teórico de la Clase 8 |
+| `clase8-guia-practica.pdf` | La guía práctica opcional de la Clase 8 |
 
 Usalo solo para aprender: escaneá y probá únicamente en tus equipos o con permiso escrito.
 
