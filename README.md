@@ -60,6 +60,22 @@ El paquete está firmado con la llave del curso. La huella de esa llave se publi
 
 Video con los 11 pasos resueltos: [La tabla de usuarios, resuelto](https://youtu.be/lXLFMWjy--g). Después de intentarlo, compará con [respuestas-usuarios.pdf](respuestas-usuarios.pdf).
 
+## Laboratorio de la Clase 9 · Hacking ético: el programa de recompensas de Novapay
+
+Novapay publicó un programa de recompensas: invita a cualquier persona a buscar fallas de seguridad en su portal y, si encontrás una y la reportás, te recompensan. En este laboratorio vos sos esa persona: participás desde afuera, con las reglas del programa. Novapay, las personas y los datos son ficticios.
+
+Acceder a un sistema sin autorización es delito en la Argentina (artículo 153 bis del Código Penal, incorporado por la Ley 26.388). El programa de recompensas es esa autorización y define qué podés probar y qué no. Probá únicamente este laboratorio, en tu propio Cloud Shell.
+
+Abrí [Google Cloud Shell](https://shell.cloud.google.com) y ejecutá estas líneas juntas. Descargan el laboratorio, comprueban el hash y, si coincide, lo encienden:
+
+```
+cd ~ && curl -fsSLO https://lfjuarez.github.io/novapay/prueba-novapay.tar.gz \
+&& echo "9299b5f0bcc92d248f338599adfca6572549fd2cb9480bdaa59af603c52eb0be  prueba-novapay.tar.gz" | sha256sum -c \
+&& tar xzf prueba-novapay.tar.gz && cd prueba-novapay && bash iniciar.sh
+```
+
+Tiene que aparecer `prueba-novapay.tar.gz: OK`: esa es la señal de que el hash coincide. La guía se abre a la derecha en Cloud Shell y también está en [clase9-guia-laboratorio.pdf](clase9-guia-laboratorio.pdf). Leé `preparar.sh` e `iniciar.sh` antes de ejecutarlos: solo funcionan en Google Cloud Shell, no escanean direcciones externas ni envían nada a internet. Las herramientas (httpx, ffuf, katana y nuclei) se descargan en la Fase 0 de la guía.
+
 ## Contenido
 
 | Archivo | Qué es |
@@ -83,6 +99,8 @@ Video con los 11 pasos resueltos: [La tabla de usuarios, resuelto](https://youtu
 | `clase7-guia-practica.pdf` | La guía práctica opcional de la Clase 7 |
 | `clase8-slides.pdf`, `clase8-resumen.pdf` | Los slides, con los temas opcionales incluidos, y el resumen teórico de la Clase 8 |
 | `clase8-guia-practica.pdf` | La guía práctica opcional de la Clase 8 |
+| `prueba-novapay.tar.gz` | El laboratorio de la Clase 9: el portal de Novapay, el panel del programa de recompensas y los scripts para encenderlo |
+| `clase9-guia-laboratorio.pdf` | La guía del laboratorio de hacking ético de la Clase 9 |
 
 Usalo solo para aprender: escaneá y probá únicamente en tus equipos o con permiso escrito.
 
