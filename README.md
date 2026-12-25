@@ -76,6 +76,14 @@ cd ~ && curl -fsSLO https://lfjuarez.github.io/novapay/prueba-novapay.tar.gz \
 
 Tiene que aparecer `prueba-novapay.tar.gz: OK`: esa es la señal de que el hash coincide. La guía se abre a la derecha en Cloud Shell y también está en [clase9-guia-laboratorio.pdf](clase9-guia-laboratorio.pdf). Leé `preparar.sh` e `iniciar.sh` antes de ejecutarlos: solo funcionan en Google Cloud Shell, no escanean direcciones externas ni envían nada a internet. Las herramientas (httpx, ffuf, katana y nuclei) se descargan en la Fase 0 de la guía.
 
+**Para seguir otro día, o si se corta la conexión,** no pegues de nuevo el bloque de arriba. Ejecutá esto, que vuelve a encender el laboratorio y abre la guía con tu avance:
+
+```
+bash ~/prueba-novapay/iniciar.sh
+```
+
+El bloque de arriba vuelve a poner los archivos originales. Tus reportes y tu código se conservan, pero perderías la corrección que hacés en la fase 11.
+
 ## Contenido
 
 | Archivo | Qué es |
