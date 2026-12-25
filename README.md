@@ -70,7 +70,7 @@ Abrí [Google Cloud Shell](https://shell.cloud.google.com) y ejecutá estas lín
 
 ```
 cd ~ && curl -fsSLO https://lfjuarez.github.io/novapay/prueba-novapay.tar.gz \
-&& echo "2e86ddd9284620a512cf43e28f077b0f88a0cc44a7474f6098edc5514563ce94  prueba-novapay.tar.gz" | sha256sum -c \
+&& echo "0242fcfec10ff40356a04014385c7c27308c8865cea31f3d8be463d157dd54e0  prueba-novapay.tar.gz" | sha256sum -c \
 && tar xzf prueba-novapay.tar.gz && cd prueba-novapay && bash iniciar.sh
 ```
 
