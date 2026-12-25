@@ -70,19 +70,25 @@ Abrí [Google Cloud Shell](https://shell.cloud.google.com) y ejecutá estas lín
 
 ```
 cd ~ && curl -fsSLO https://lfjuarez.github.io/novapay/prueba-novapay.tar.gz \
-&& echo "0242fcfec10ff40356a04014385c7c27308c8865cea31f3d8be463d157dd54e0  prueba-novapay.tar.gz" | sha256sum -c \
+&& echo "ffcfa1e4ccb3350a923ee9938eb5ab21c9d5e068d1730e50d8e90718c4325112  prueba-novapay.tar.gz" | sha256sum -c \
 && tar xzf prueba-novapay.tar.gz && cd prueba-novapay && bash iniciar.sh
 ```
 
-Tiene que aparecer `prueba-novapay.tar.gz: OK`: esa es la señal de que el hash coincide. La guía se abre a la derecha en Cloud Shell y también está en [clase9-guia-laboratorio.pdf](clase9-guia-laboratorio.pdf). Leé `preparar.sh` e `iniciar.sh` antes de ejecutarlos: solo funcionan en Google Cloud Shell, no escanean direcciones externas ni envían nada a internet. Las herramientas (httpx, ffuf, katana y nuclei) se descargan en la Fase 0 de la guía.
+Tiene que aparecer `prueba-novapay.tar.gz: OK`: esa es la señal de que el hash coincide. La guía se abre a la derecha en Cloud Shell y también está en [clase9-guia-laboratorio.pdf](clase9-guia-laboratorio.pdf). Leé `preparar.sh`, `iniciar.sh` y `comenzar-de-cero.sh` antes de ejecutarlos: solo funcionan en Google Cloud Shell, no escanean direcciones externas ni envían nada a internet. Las herramientas (httpx, ffuf, katana y nuclei) se descargan en la Fase 0 de la guía.
 
-**Para seguir otro día, o si se corta la conexión,** no pegues de nuevo el bloque de arriba. Ejecutá esto, que vuelve a encender el laboratorio y abre la guía con tu avance:
+**Para seguir otro día, o si se corta la conexión,** no pegues de nuevo el bloque de arriba. Ejecutá esto, que vuelve a encender el laboratorio y abre la guía. Si la guía pregunta si querés retomar el instructivo donde lo dejaste, tocá **Sí**. El comando es:
 
 ```
 bash ~/prueba-novapay/iniciar.sh
 ```
 
 El bloque de arriba vuelve a poner los archivos originales. Tus reportes y tu código se conservan, pero perderías la corrección que hacés en la fase 11.
+
+**Para comenzar de cero,** ejecutá esto y presioná Enter cuando te lo pida. Borra tu avance, tus reportes y la corrección de la fase 11. Las herramientas quedan instaladas. Si la guía pregunta si querés retomar el instructivo donde lo dejaste, tocá **No**. El comando es:
+
+```
+bash ~/prueba-novapay/comenzar-de-cero.sh
+```
 
 ## Contenido
 
