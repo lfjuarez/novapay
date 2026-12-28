@@ -114,6 +114,7 @@ bash ~/prueba-novapay/comenzar-de-cero.sh
 | `clase8-slides.pdf`, `clase8-resumen.pdf` | Los slides, con los temas opcionales incluidos, y el resumen teórico de la Clase 8 |
 | `clase8-guia-practica.pdf` | La guía práctica opcional de la Clase 8 |
 | `prueba-novapay.tar.gz` | El laboratorio de la Clase 9: el portal de Novapay, el panel del programa de recompensas y los scripts para encenderlo |
+| `clase9-slides.pdf`, `clase9-resumen.pdf` | Los slides, con los temas opcionales incluidos, y el resumen teórico de la Clase 9 |
 | `clase9-guia-laboratorio.pdf` | La guía del laboratorio de hacking ético de la Clase 9 |
 
 Usalo solo para aprender: escaneá y probá únicamente en tus equipos o con permiso escrito.
